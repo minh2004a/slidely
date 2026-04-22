@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Slidely</title>
+        <link rel="stylesheet" href="src/slidely.css" />
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            .slidely-slide {
+                text-align: center;
+                padding: 50px;
+            }
+
+            .slidely-slide:nth-child(1) {
+                background-color: red;
+            }
+            .slidely-slide:nth-child(2) {
+                background-color: green;
+            }
+            .slidely-slide:nth-child(3) {
+                background-color: blue;
+            }
+            .slidely-slide:nth-child(4) {
+                background-color: yellow;
+            }
+            .slidely-slide:nth-child(5) {
+                background-color: purple;
+            }
+            .slidely-slide:nth-child(6) {
+                background-color: orange;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="my-slide">
+            <div>Slide 1</div>
+            <div>Slide 2</div>
+            <div>Slide 3</div>
+            <div>Slide 4</div>
+            <div>Slide 5</div>
+            <div>Slide 6</div>
+        </div>
+        <script src="src/slidely.js"></script>
+        <script>
+            const mySlide = new Slidely("#my-slide", {
+                items: 1,
+                loop: true,
+            });
+        </script>
+    </body>
+</html>

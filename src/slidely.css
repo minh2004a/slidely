@@ -1,0 +1,32 @@
+.slidely-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+.slidely-track {
+    display: flex;
+    transition: transform 0.3s ease;
+}
+
+.slidely-slide {
+    flex: 0 0 auto;
+}
+
+.slidely-prev,
+.slidely-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    background-color: #8f8888;
+    border: none;
+    padding: 10px;
+}
+
+.slidely-prev {
+    left: 10px;
+}
+
+.slidely-next {
+    right: 10px;
+}
