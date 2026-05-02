@@ -1,11 +1,15 @@
 .slidely-wrapper {
-    position: relative;
     width: 100%;
     overflow: hidden;
+    position: relative;
 }
+
+.slidely-content {
+    position: relative;
+}
+
 .slidely-track {
     display: flex;
-    transition: transform 0.3s ease;
 }
 
 .slidely-slide {
@@ -21,6 +25,8 @@
     background-color: #8f8888;
     border: none;
     padding: 10px;
+    z-index: 10;
+    pointer-events: auto;
 }
 
 .slidely-prev {
@@ -29,4 +35,25 @@
 
 .slidely-next {
     right: 10px;
+}
+
+.slidely-nav {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    gap: 10px;
+}
+
+.slidely-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    background-color: #ccc;
+    cursor: pointer;
+}
+
+.slidely-dot.active {
+    background-color: #333;
 }

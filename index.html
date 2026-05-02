@@ -16,40 +16,69 @@
                 padding: 50px;
             }
 
-            .slidely-slide:nth-child(1) {
+            .slide-1 {
                 background-color: red;
             }
-            .slidely-slide:nth-child(2) {
+            .slide-2 {
                 background-color: green;
             }
-            .slidely-slide:nth-child(3) {
+            .slide-3 {
                 background-color: blue;
             }
-            .slidely-slide:nth-child(4) {
+            .slide-4 {
                 background-color: yellow;
             }
-            .slidely-slide:nth-child(5) {
+            .slide-5 {
                 background-color: purple;
             }
-            .slidely-slide:nth-child(6) {
+            .slide-6 {
                 background-color: orange;
+            }
+            .my-controls {
+                display: flex;
+                justify-content: center;
+                gap: 10px;
+                margin-top: 20px;
+            }
+            .my-controls button {
+                padding: 10px 20px;
+                cursor: pointer;
+                background: #333;
+                color: #fff;
+                border: none;
+                border-radius: 4px;
+                font-size: 16px;
+            }
+            .my-controls button:hover {
+                background: #555;
             }
         </style>
     </head>
     <body>
         <div id="my-slide">
-            <div>Slide 1</div>
-            <div>Slide 2</div>
-            <div>Slide 3</div>
-            <div>Slide 4</div>
-            <div>Slide 5</div>
-            <div>Slide 6</div>
+            <div class="slide-1">Slide 1</div>
+            <div class="slide-2">Slide 2</div>
+            <div class="slide-3">Slide 3</div>
+            <div class="slide-4">Slide 4</div>
+            <div class="slide-5">Slide 5</div>
+            <div class="slide-6">Slide 6</div>
+        </div>
+        <div class="my-controls">
+            <button class="prev-btn">Prev</button>
+            <button class="next-btn">Next</button>
         </div>
         <script src="src/slidely.js"></script>
         <script>
             const mySlide = new Slidely("#my-slide", {
                 items: 1,
                 loop: true,
+                // controls: false,
+                // controlsText: ["Prev", "Next"],
+                // prevButton: ".prev-btn",
+                // nextButton: ".next-btn",
+                // sliceBy: 2,
+                // autoPlay: true,
+                // autoPlayHoverPause: false,
             });
         </script>
     </body>
